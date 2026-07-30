@@ -1,0 +1,743 @@
+<!DOCTYPE html><html lang="ar" dir="rtl"><head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0"><title>Smart Study Planner | مخطط الدراسة الذكي</title>
+
+<link rel="stylesheet" href="style.css">
+
+</head><body><div class="app-container"><!-- =========================
+     HEADER
+========================== -->
+
+<header class="app-header">
+
+    <div class="app-name-box">
+
+        <div class="app-icon ">👩🏻‍💻</div>
+
+        <div class="app-title ">
+
+            <div class="app-title-en">
+               🩷 Smart Study Planner
+            </div>
+
+            <div class="app-title-ar">
+          مخطط الدراسة الذكي🩷
+            </div>
+
+        </div>
+
+    </div>
+
+
+    <!-- عبارة ترحيب خارج الكرت -->
+
+    <div class="welcome-text">
+        <span> أهلاً بك في Smart Study Planner🩷</span>
+        <small>كل أدوات دراستك في مكان واحد 📚</small>
+    </div>
+
+
+    <!-- NAVIGATION -->
+
+    <nav class="navigation">
+
+        <button class="nav-button" data-section="home">
+    <span class="nav-text">الرئيسية</span>
+</button>
+
+        <button class="nav-button" data-section="lectures">
+    <span class="nav-text">المحاضرات</span>
+</button>
+
+        <button class="nav-button" data-section="assignments">
+    <span class="nav-text">الواجبات</span>
+</button>
+
+        <button class="nav-button" data-section="quiz">
+    <span class="nav-text">Quiz</span>
+</button>
+
+        <button class="nav-button" data-section="handouts">
+    <span class="nav-text">الملزمات</span>
+        </button>
+
+        <button class="nav-button" data-section="settings">
+    <span class="nav-text">الإعدادات</span>
+        </button>
+
+    </nav>
+
+</header>
+
+
+<!-- =========================
+     MAIN
+========================== -->
+
+<main>
+
+    <!-- HOME -->
+
+    <section id="home" class="section active">
+
+        <div class="dashboard-grid">
+
+            <div class="dashboard-card">
+
+                <div class="card-icon">📅</div>
+
+                <h3>محاضرة اليوم</h3>
+
+                <div id="todayLecture">
+                    لا توجد محاضرات اليوم
+                </div>
+
+            </div>
+
+
+            <div class="dashboard-card">
+
+                <div class="card-icon">📝</div>
+
+                <h3>الواجب القادم</h3>
+
+                <div id="nextAssignment">
+                    لا يوجد واجب قادم
+                </div>
+
+            </div>
+
+
+            <div class="dashboard-card">
+
+                <div class="card-icon">❓</div>
+
+                <h3>Quiz القادم</h3>
+
+                <div id="nextQuiz">
+                    لا يوجد Quiz قادم
+                </div>
+
+            </div>
+
+
+            <div class="dashboard-card">
+
+                <div class="card-icon">📚</div>
+
+                <h3>الملزمات</h3>
+
+                <div id="handoutsCount">
+                    0 ملزمة
+                </div>
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- =========================
+         LECTURES
+    ========================== -->
+
+    <section id="lectures" class="section">
+
+        <div class="content-card lectures-content">
+
+            <div class="section-heading">
+
+                <div>
+                    <h2>📅 جدول المحاضرات الأسبوعي</h2>
+
+                    <p class="section-description">
+                        رتبي محاضراتج من الأحد إلى الخميس بسهولة 💜
+                    </p>
+                </div>
+
+            </div>
+
+
+            <div class="weekly-schedule">
+
+
+                <!-- الأحد -->
+
+                <div class="day-card">
+
+                    <div class="day-title">
+                        🌸 الأحد
+                    </div>
+
+                    <div class="day-form">
+
+                        <input
+                            type="text"
+                            id="subject-sunday"
+                            placeholder="اسم المادة">
+
+                        <input
+                            type="time"
+                            id="time-sunday">
+
+                        <button
+                            class="primary-button add-day-lecture"
+                            data-day="0">
+
+                            ➕ إضافة
+
+                        </button>
+
+                    </div>
+
+                    <div
+                        id="lectures-sunday"
+                        class="day-lectures">
+                    </div>
+
+                </div>
+
+
+                <!-- الاثنين -->
+
+                <div class="day-card">
+
+                    <div class="day-title">
+                        💗 الاثنين
+                    </div>
+
+                    <div class="day-form">
+
+                        <input
+                            type="text"
+                            id="subject-monday"
+                            placeholder="اسم المادة">
+
+                        <input
+                            type="time"
+                            id="time-monday">
+
+                        <button
+                            class="primary-button add-day-lecture"
+                            data-day="1">
+
+                            ➕ إضافة
+
+                        </button>
+
+                    </div>
+
+                    <div
+                        id="lectures-monday"
+                        class="day-lectures">
+                    </div>
+
+                </div>
+
+
+                <!-- الثلاثاء -->
+
+                <div class="day-card">
+
+                    <div class="day-title">
+                        💜 الثلاثاء
+                    </div>
+
+                    <div class="day-form">
+
+                        <input
+                            type="text"
+                            id="subject-tuesday"
+                            placeholder="اسم المادة">
+
+                        <input
+                            type="time"
+                            id="time-tuesday">
+
+                        <button
+                            class="primary-button add-day-lecture"
+                            data-day="2">
+
+                            ➕ إضافة
+
+                        </button>
+
+                    </div>
+
+                    <div
+                        id="lectures-tuesday"
+                        class="day-lectures">
+                    </div>
+
+                </div>
+
+
+                <!-- الأربعاء -->
+
+                <div class="day-card">
+
+                    <div class="day-title">
+                        🌷 الأربعاء
+                    </div>
+
+                    <div class="day-form">
+
+                        <input
+                            type="text"
+                            id="subject-wednesday"
+                            placeholder="اسم المادة">
+
+                        <input
+                            type="time"
+                            id="time-wednesday">
+
+                        <button
+                            class="primary-button add-day-lecture"
+                            data-day="3">
+
+                            ➕ إضافة
+
+                        </button>
+
+                    </div>
+
+                    <div
+                        id="lectures-wednesday"
+                        class="day-lectures">
+                    </div>
+
+                </div>
+
+
+                <!-- الخميس -->
+
+                <div class="day-card">
+
+                    <div class="day-title">
+                        🪻 الخميس
+                    </div>
+
+                    <div class="day-form">
+
+                        <input
+                            type="text"
+                            id="subject-thursday"
+                            placeholder="اسم المادة">
+
+                        <input
+                            type="time"
+                            id="time-thursday">
+
+                        <button
+                            class="primary-button add-day-lecture"
+                            data-day="4">
+
+                            ➕ إضافة
+
+                        </button>
+
+                    </div>
+
+                    <div
+                        id="lectures-thursday"
+                        class="day-lectures">
+                    </div>
+
+                </div>
+
+            </div>
+
+
+            <!-- مخفي للتوافق -->
+
+            <div
+                id="lecturesList"
+                class="items-list hidden-compat">
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- =========================
+         ASSIGNMENTS
+    ========================== -->
+
+    <section id="assignments" class="section">
+
+        <div class="content-card">
+
+            <h2>📚 الواجبات</h2>
+
+            <p class="section-description">
+                أضف واجبات الأسبوع وتاريخ التسليم.
+            </p>
+
+            <div class="form-grid">
+
+                <div class="form-group">
+
+                    <label>اسم الواجب</label>
+
+                    <input
+                        type="text"
+                        id="assignmentName"
+                        placeholder="مثلاً: تقرير الشبكات">
+
+                </div>
+
+
+                <div class="form-group">
+
+                    <label>تاريخ التسليم</label>
+
+                    <input
+                        type="date"
+                        id="assignmentDate">
+
+                </div>
+
+            </div>
+
+            <button
+                id="addAssignmentBtn"
+                class="primary-button">
+
+                ➕ إضافة واجب
+
+            </button>
+
+            <div
+                id="assignmentsList"
+                class="items-list">
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- =========================
+         QUIZ
+    ========================== -->
+
+    <section id="quiz" class="section">
+
+        <div class="content-card">
+
+            <h2>❓ Quiz</h2>
+
+            <p class="section-description">
+                أضف الاختبارات القادمة مع التاريخ والوقت.
+            </p>
+
+            <div class="form-grid">
+
+                <div class="form-group">
+
+                    <label>اسم المادة</label>
+
+                    <input
+                        type="text"
+                        id="quizSubject"
+                        placeholder="مثلاً: البرمجة">
+
+                </div>
+
+
+                <div class="form-group">
+
+                    <label>التاريخ</label>
+
+                    <input
+                        type="date"
+                        id="quizDate">
+
+                </div>
+
+
+                <div class="form-group">
+
+                    <label>الوقت</label>
+
+                    <input
+                        type="time"
+                        id="quizTime">
+
+                </div>
+
+            </div>
+
+            <button
+                id="addQuizBtn"
+                class="primary-button">
+
+                ➕ إضافة Quiz
+
+            </button>
+
+            <div
+                id="quizzesList"
+                class="items-list">
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- =========================
+         HANDOUTS
+    ========================== -->
+
+    <section id="handouts" class="section">
+
+        <div class="content-card">
+
+            <h2>📄 الملزمات</h2>
+
+            <p class="section-description">
+                ارفع ملزمة PDF، واستخرج النص ورتبه
+                English ثم العربية فقرةً فقرة.
+            </p>
+
+
+            <div class="upload-area">
+
+                <div class="upload-icon">
+                    📄
+                </div>
+
+                <h3>
+                    رفع ملزمة PDF
+                </h3>
+
+                <p>
+                    اختر ملف PDF من جهازك.
+                </p>
+
+                <label
+                    for="pdfInput"
+                    class="upload-button">
+
+                    📁 اختيار PDF
+
+                </label>
+
+                <input
+                    type="file"
+                    id="pdfInput"
+                    accept=".pdf,application/pdf">
+
+                <div id="selectedFileName"></div>
+
+            </div>
+
+
+            <button
+                id="extractPdfBtn"
+                class="primary-button"
+                disabled>
+
+                📖 قراءة الملزمة
+
+            </button>
+
+
+            <div
+                id="pdfStatus"
+                class="status-message">
+            </div>
+
+
+            <div
+                id="translationArea"
+                class="translation-area hidden">
+
+                <div class="translation-header">
+
+                    <h3>
+                        🌍 الملزمة English + العربية
+                    </h3>
+
+                    <button
+                        id="translateAllBtn"
+                        class="primary-button">
+
+                        🌍 ترجمة الكل
+
+                    </button>
+
+                </div>
+
+                <div
+                    id="paragraphsContainer"
+                    class="paragraphs-container">
+                </div>
+
+            </div>
+
+
+            <div class="saved-handouts">
+
+                <h3>
+                    📚 الملزمات المحفوظة
+                </h3>
+
+                <div
+                    id="savedHandoutsList"
+                    class="items-list">
+                </div>
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- =========================
+         SETTINGS
+    ========================== -->
+
+    <section id="settings" class="section">
+
+        <div class="content-card">
+
+            <h2>⚙️ الإعدادات</h2>
+
+
+            <div class="setting-row">
+
+                <div>
+
+                    <h3>🌙 الوضع الليلي</h3>
+
+                    <p>
+                        تشغيل أو إيقاف الوضع الليلي.
+                    </p>
+
+                </div>
+
+                <label class="switch">
+
+                    <input
+                        type="checkbox"
+                        id="darkModeToggle">
+
+                    <span class="slider"></span>
+
+                </label>
+
+            </div>
+
+
+            <div class="setting-row">
+
+                <div>
+
+                    <h3>🌍 اللغة</h3>
+
+                    <p>
+                        تغيير لغة واجهة التطبيق.
+                    </p>
+
+                </div>
+
+                <select id="languageSelect">
+
+                    <option value="ar">
+                        🇮🇶 العربية
+                    </option>
+
+                    <option value="en">
+                        🇬🇧 English
+                    </option>
+
+                </select>
+
+            </div>
+
+
+            <div class="setting-row">
+
+                <div>
+
+                    <h3>🎨 لون التطبيق</h3>
+
+                    <p>
+                        اختر اللون الذي يناسبك.
+                    </p>
+
+                </div>
+
+                <select id="themeSelect">
+
+                    <option value="pink">
+                        🌸 وردي + بنفسجي
+                    </option>
+
+                    <option value="cyan">
+                        🩵 سماوي
+                    </option>
+
+                </select>
+
+            </div>
+
+
+            <div class="setting-row">
+
+                <div>
+
+                    <h3>🔔 الإشعارات</h3>
+
+                    <p>
+                        تفعيل إشعارات المتصفح.
+                    </p>
+
+                </div>
+
+                <button
+                    id="notificationBtn"
+                    class="primary-button">
+
+                    🔔 تفعيل الإشعارات
+
+                </button>
+
+            </div>
+
+
+            <button
+                id="closeSettingsBtn"
+                class="primary-button close-button">
+
+                ❌ إغلاق
+
+            </button>
+
+        </div>
+
+    </section>
+
+    <!-- Cybersecurity Engineers Card -->
+<div class="cyber-card">
+    <div class="cyber-icon">🩷</div>
+
+    <h2>Cybersecurity engineers</h2>
+
+    <p>Noora Mwaffaq &amp; Aya Ayed</p>
+</div>
+
+</main>
+
+
+<div id="toast" class="toast"></div>
+
+</div><!-- PDF.js --><script
+    src="https://cdnjs.cloudflare.com/ajax/libs/pdf.js/3.11.174/pdf.min.js">
+</script><!-- Main JavaScript --><script src="script.js"></script></body>
+</html>
